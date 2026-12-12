@@ -1,18 +1,12 @@
-<p align="center">
-  <a href=".github/assets/light/mark.svg#gh-light-mode-only"><img src=".github/assets/light/mark.svg" width="40" height="40" alt="PriceRadar" /></a><a href=".github/assets/mark.svg#gh-dark-mode-only"><img src=".github/assets/mark.svg" width="40" height="40" alt="PriceRadar" /></a>
-</p>
+<p align="center"><img src=".github/assets/emblem.svg" width="72" height="72" alt=""></p>
 
 <h1 align="center">PriceRadar</h1>
 
-<p align="center"><strong>Цены меняются. PriceRadar следит за ними.</strong></p>
+<p align="center">Сервис мониторинга цен на Wildberries, Ozon и Яндекс Маркете. В MVP есть история цен, веб-интерфейс и уведомления в Telegram.</p>
 
-<p align="center">
-  <a href=".github/assets/light/stack.svg#gh-light-mode-only"><img src=".github/assets/light/stack.svg" height="28" alt="Python · FastAPI · PostgreSQL · Docker" /></a><a href=".github/assets/stack.svg#gh-dark-mode-only"><img src=".github/assets/stack.svg" height="28" alt="Python · FastAPI · PostgreSQL · Docker" /></a>
-</p>
+<p align="center"><a href=".github/assets/light/stack.svg#gh-light-mode-only"><img src=".github/assets/light/stack.svg" height="28" alt="Python · FastAPI · PostgreSQL · Docker" /></a><a href=".github/assets/stack.svg#gh-dark-mode-only"><img src=".github/assets/stack.svg" height="28" alt="Python · FastAPI · PostgreSQL · Docker" /></a></p>
 
-MVP сервиса мониторинга Wildberries, Ozon и Яндекс Маркета: Telegram-бот, история цен, веб-дашборд и уведомления по правилам.
-
-[Запуск](#запуск-с-docker) · [Конфигурация](#конфигурация) · [Тарифы](#настройки-тарифов) · [Тесты](#тесты) · [English](#english)
+<p align="center"><a href="#запуск-с-docker">Запуск</a> &nbsp;·&nbsp; <a href="priceradar/app/services/alert_service.py">Правила уведомлений</a> &nbsp;·&nbsp; <a href="#конфигурация">Конфигурация</a> &nbsp;·&nbsp; <a href="#настройки-тарифов">Тарифы</a> &nbsp;·&nbsp; <a href="#тесты">Тесты</a> &nbsp;·&nbsp; <a href="#english">English</a></p>
 
 ## Возможности
 
